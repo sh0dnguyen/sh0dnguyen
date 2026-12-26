@@ -1,5 +1,5 @@
 <samp><sub><b>sh0d</b></sub></samp><br>
-<samp><sub>VFX artist. I also build the tools I need.</sub></samp>
+<samp><sub>VFX artist. I build the tools I need.</sub></samp>
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/pacman-dark.svg">
